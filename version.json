@@ -1,13 +1,15 @@
 {
-  "version": "1.1.1",
-  "date": "2026-11-13",
-  "url": "https://raw.githubusercontent.com/Dialsoft/crashscout-releases/main/v1.1.1/CrashScout.exe",
-  "sha256": "fea70361039c074f4af00b812ff743ef345a86faae30d60cb01ed9700d4108e4",
+  "version": "1.2.0",
+  "date": "2026-12-03",
+  "url": "https://raw.githubusercontent.com/Dialsoft/crashscout-releases/main/v1.2.0/CrashScout.exe",
+  "sha256": "471a4bc1386ce06708f21aa9eb892468cdf2201c27b3f657d5277de4254648fc",
   "notes": [
-    "Release notes are now inside the program (Help tab).",
-    "New Help buttons: Watch the Video (narrated explainer) and dialsoft.com.",
-    "From 1.1.0: Record Now screen recording, restarts that were asked for, network share crash analysis."
+    "New Event Watch tab: a live Event Viewer in plain English - every new Windows event explained within seconds, with the technical details alongside.",
+    "Each event shows the PC's readings at that moment: graphics temperature, load and fan, processor temperature and speed.",
+    "New alerts Windows never logs: fans stuck at high speed, parts running hot, processor throttling, Explorer or desktop restarts.",
+    "Links side effects to their cause, e.g. Explorer restarting right after a graphics driver reset.",
+    "Summary with what to try, alert beep, Copy details, Send Test Event and Save Watch Report."
   ],
-  "size": 9786368,
-  "published": "2026-11-13"
+  "size": 9992704,
+  "published": "2026-12-03"
 }

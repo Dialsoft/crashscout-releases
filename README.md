@@ -6,7 +6,7 @@ Crash Scout is a single portable program from Dialsoft LLC. Nothing is installed
 
 ## Download
 
-**[Download CrashScout.exe (version 1.1.1)](https://github.com/Dialsoft/crashscout-releases/raw/main/v1.1.1/CrashScout.exe)**
+**[Download CrashScout.exe (version 1.2.0)](https://github.com/Dialsoft/crashscout-releases/raw/main/v1.2.0/CrashScout.exe)**
 
 1. Save the file anywhere (a USB stick is fine) and run it.
 2. Answer **Yes** to the Windows administrator prompt (needed to read blue screen dump files).
@@ -16,6 +16,7 @@ Windows SmartScreen may warn about a new program: choose **More info > Run anywa
 
 ## What it does
 
+- **Event Watch**: a live Event Viewer in plain English - graphics driver resets, Explorer crashes, heat, throttling, stuck fans and hardware errors explained the moment they happen, with the technical details and the PC's readings at that instant
 - Reads every blue screen (bugcheck) stop code and explains it in plain English
 - Tells blue screens apart from sudden power-loss restarts and freezes
 - Ranks the likely causes - graphics, processor, memory, power, heat, storage, drivers - with steps to try
@@ -30,9 +31,9 @@ A narrated explainer video (about two minutes) is in this repository: `CrashScou
 
 ## Release notes
 
-See [RELEASE-NOTES.md](RELEASE-NOTES.md). Newest: **1.1.1** (November 13, 2026) adds release notes and video buttons inside the program.
+See [RELEASE-NOTES.md](RELEASE-NOTES.md). Newest: **1.2.0** (December 3, 2026) adds Event Watch, a live plain-English Event Viewer with heat and stuck-fan alerts.
 
 ---
-SHA-256 of CrashScout.exe 1.1.1: `fea70361039c074f4af00b812ff743ef345a86faae30d60cb01ed9700d4108e4`
+SHA-256 of CrashScout.exe 1.2.0: `471a4bc1386ce06708f21aa9eb892468cdf2201c27b3f657d5277de4254648fc`
 
 Copyright (c) Dialsoft LLC. `version.json` is the update feed read by the program.

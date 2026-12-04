@@ -1,5 +1,11 @@
 # Crash Scout release notes
 
+## 1.2.1 - December 3, 2026
+- **Event Watch now shows far more of the event log**: it loads the last 30 days of warnings, errors and critical records by default (was 24 hours), up to 2,000 per log (was 400), and the period can go back 90 days.
+- **Most frequent problems**: every warning and error grouped by source and event ID and counted, most frequent first. Click a row to list just those entries.
+- The Setup log is read as well as System and Application, and Settings lets you add any other Windows log by name.
+- New settings: Most past records per log, Extra Windows logs to read.
+
 ## 1.2.0 - December 3, 2026
 - **Event Watch** (new tab): a live Event Viewer in plain English. Follows the Windows System, Application and thermal event logs while Crash Scout is open and explains each new record within seconds, with the full technical details (log, source, event ID, level, message, data fields) alongside.
 - Each entry carries the PC's readings at that moment: graphics temperature, load and fan, processor temperature and speed, fans.

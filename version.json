@@ -1,15 +1,13 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2026-12-03",
-  "url": "https://raw.githubusercontent.com/Dialsoft/crashscout-releases/main/v1.2.0/CrashScout.exe",
-  "sha256": "471a4bc1386ce06708f21aa9eb892468cdf2201c27b3f657d5277de4254648fc",
+  "url": "https://raw.githubusercontent.com/Dialsoft/crashscout-releases/main/v1.2.1/CrashScout.exe",
+  "sha256": "9ad7ae9290807753ec599087388f9de3f25bc61c720a3711a54ffc373f905ed3",
   "notes": [
-    "New Event Watch tab: a live Event Viewer in plain English - every new Windows event explained within seconds, with the technical details alongside.",
-    "Each event shows the PC's readings at that moment: graphics temperature, load and fan, processor temperature and speed.",
-    "New alerts Windows never logs: fans stuck at high speed, parts running hot, processor throttling, Explorer or desktop restarts.",
-    "Links side effects to their cause, e.g. Explorer restarting right after a graphics driver reset.",
-    "Summary with what to try, alert beep, Copy details, Send Test Event and Save Watch Report."
+    "Event Watch now shows far more of the event log: the last 30 days of warnings and errors by default (was 24 hours), up to 2,000 per log (was 400), and up to 90 days back.",
+    "New Most frequent problems table: every warning and error grouped by source and event ID and counted. Click a row to list just those.",
+    "The Setup log is read too, and Settings lets you add any other Windows log by name."
   ],
-  "size": 9992704,
+  "size": 10026496,
   "published": "2026-12-03"
 }

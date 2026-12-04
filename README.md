@@ -6,7 +6,7 @@ Crash Scout is a single portable program from Dialsoft LLC. Nothing is installed
 
 ## Download
 
-**[Download CrashScout.exe (version 1.2.0)](https://github.com/Dialsoft/crashscout-releases/raw/main/v1.2.0/CrashScout.exe)**
+**[Download CrashScout.exe (version 1.2.1)](https://github.com/Dialsoft/crashscout-releases/raw/main/v1.2.1/CrashScout.exe)**
 
 1. Save the file anywhere (a USB stick is fine) and run it.
 2. Answer **Yes** to the Windows administrator prompt (needed to read blue screen dump files).
@@ -31,9 +31,9 @@ A narrated explainer video (about two minutes) is in this repository: `CrashScou
 
 ## Release notes
 
-See [RELEASE-NOTES.md](RELEASE-NOTES.md). Newest: **1.2.0** (December 3, 2026) adds Event Watch, a live plain-English Event Viewer with heat and stuck-fan alerts.
+See [RELEASE-NOTES.md](RELEASE-NOTES.md). Newest: **1.2.1** (December 3, 2026): Event Watch loads 30 days of event log history and groups the most frequent problems.
 
 ---
-SHA-256 of CrashScout.exe 1.2.0: `471a4bc1386ce06708f21aa9eb892468cdf2201c27b3f657d5277de4254648fc`
+SHA-256 of CrashScout.exe 1.2.1: `9ad7ae9290807753ec599087388f9de3f25bc61c720a3711a54ffc373f905ed3`
 
 Copyright (c) Dialsoft LLC. `version.json` is the update feed read by the program.
